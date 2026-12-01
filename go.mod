@@ -6,7 +6,7 @@ require (
 	github.com/dlclark/regexp2/v2 v2.12.0
 	github.com/karloscodes/cartridge v1.9.1
 	github.com/karloscodes/matcha v0.12.18
-	github.com/mattn/go-sqlite3 v1.14.52
+	github.com/mattn/go-sqlite3 v1.14.53
 	github.com/oschwald/geoip2-golang v1.13.0
 	github.com/pariz/gountries v0.1.6
 	github.com/stretchr/testify v1.12.1
